@@ -1,0 +1,6 @@
+{
+  "name": "GLOWÉ BEAUTY | Luxury Cosmetics & Skincare",
+  "description": "Professional luxury beauty brand offering premium cosmetics, skincare, lipsticks, serums, and beauty accessories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
